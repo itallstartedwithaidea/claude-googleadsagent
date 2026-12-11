@@ -12,7 +12,7 @@ jobs:
     name: JSON + YAML schema check
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Validate plugin.json
         run: |
           python3 -c "import json; json.load(open('.claude-plugin/plugin.json'))"
@@ -56,8 +56,8 @@ jobs:
     name: Hook and monitor tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 20
       - run: node --test tests/*.test.js
@@ -66,7 +66,7 @@ jobs:
     name: No secrets scan
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Scan for token-shaped strings
         run: |
           set +e
@@ -87,7 +87,7 @@ jobs:
     name: Plugin install dry-run
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Confirm directory layout
         run: |
           test -f .claude-plugin/plugin.json
