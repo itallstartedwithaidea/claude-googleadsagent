@@ -136,7 +136,7 @@ function generateTable(schema: TableSchema): string {
 
 - [Workflow Orchestration](../workflow-orchestration/)
 - [Batch Processing](../batch-processing/)
-- [MCP Server Creation](../../ai-agent-engineering/mcp-server-creation/)
+- [MCP Server Creation](../mcp-server-creation/)
 
 ## Keywords
 

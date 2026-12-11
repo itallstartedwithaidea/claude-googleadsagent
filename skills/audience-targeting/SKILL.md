@@ -282,7 +282,7 @@ The skill integrates with the Remarketing Strategy skill for advanced retargetin
 - [Remarketing Strategy](../remarketing-strategy/) - Remarketing lists are a core audience type; audience targeting powers retargeting orchestration
 - [PMax Optimization](../pmax-optimization/) - Audience signals are critical inputs that accelerate Performance Max learning phases
 - [Conversion Tracking](../conversion-tracking/) - Accurate conversion events ensure audience membership rules fire correctly
-- [Entity Memory Management](../../ai-agent-engineering/entity-memory-management/) - Tracks audience segments and targeting decisions across agent sessions
+- [Entity Memory Management](../entity-memory-management/) - Tracks audience segments and targeting decisions across agent sessions
 
 ## Keywords
 

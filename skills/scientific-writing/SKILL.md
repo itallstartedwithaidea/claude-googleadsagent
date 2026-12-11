@@ -137,8 +137,8 @@ class ManuscriptBuilder:
 
 - [Research Methodology](../research-methodology/)
 - [Data Analysis](../data-analysis/)
-- [AI Chat Studio](../../productivity/ai-chat-studio/)
-- [Assistant Presets](../../productivity/assistant-presets/)
+- [AI Chat Studio](../ai-chat-studio/)
+- [Assistant Presets](../assistant-presets/)
 
 ## Keywords
 

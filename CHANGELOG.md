@@ -4,6 +4,20 @@ All notable changes to the Google Ads Agent plugin will be documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the plugin follows commit-SHA-based versioning (every commit on `main` is a new version in the Anthropic community marketplace).
 
+## [1.0.2] — 2026-12-10
+
+### Fixed
+- **Credentials.** The docs said Claude Code loads `.env`; it doesn't, so every Google Ads call failed with "No credentials found". Setup now uses `~/google-ads.yaml`, and unset variables no longer reach the servers as literal `${...}` text. ([#2](https://github.com/itallstartedwithaidea/claude-googleadsagent/issues/2))
+- **GAQL check.** The hook waited for a tool called `run_gaql`, which doesn't exist here, and answered in a format Claude Code doesn't accept, so it never ran. It now checks `execute_gaql`.
+- **Audit log.** It recorded every Claude Code tool under `~/.gemini/logs`. It now records only this plugin's tools, in `~/.claude/logs/googleadsagent.log`, without query text.
+- **Anomaly monitor.** It reported "no anomalies detected" without checking anything. It now runs read-only checks against your account and stays quiet when there's nothing to report. Needs `GOOGLE_ADS_CUSTOMER_ID`.
+- **`/login`, `/logout`, `/switch`, `/status`** called tools from the Gemini extension. They now use this plugin's tools.
+- **Buddy** was told to install a Python package and call actions this plugin doesn't have. Its instructions now list the real tools.
+- Links between skills, and a budget field name in the audit skill.
+
+### Added
+- Tests for the hooks, the monitor and skill links, run in CI.
+
 ## [1.0.1] — 2026-05-21
 
 ### Added

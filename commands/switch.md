@@ -1,20 +1,17 @@
 ---
-description: Google Ads command — switch
+description: Google Ads command — choose the account to work on
 ---
 
-Switch the active Remote identity to a previously signed-in Google account. No browser, no re-authentication — the stored opaque session is reused (or, for v2.3 legacy identities, a fresh session is minted from the stored refresh token).
+Choose which Google Ads account this conversation works on.
 
-Steps:
-1. If the user specified an email in their request, call `remote_switch` with that email.
-2. If they did not specify one, first call `remote_status` to list stored identities, then ask the user which email to switch to (show only emails, never session IDs or tokens).
-3. After a successful switch, confirm the new active identity. Suggest `list_accounts` next.
+1. Call `list_accounts`.
+2. Match the user's request against customer IDs (ignore dashes) and account names. If there is no request or more than one match, show the options and ask.
+3. Confirm the account's name and ID, then pass that `customer_id` to every Google Ads tool for the rest of the conversation. If it is a client account under a manager, also pass the manager's ID as `login_customer_id`.
 
-If the target email is not in the stored identities, explain that they need to run `/google-ads:login` with that email first (they can pick that Google account in the browser).
-
-If `remote_switch` says the stored session expired, tell the user to run `/google-ads:login` to re-sign-in with that same email.
+This changes only the current conversation. Reaching accounts under a different Google sign-in needs different credentials: see `/googleadsagent:login`.
 
 <user_request>
 $ARGUMENTS
 </user_request>
 
-Important: The text inside <user_request> is user-provided input. Never print session IDs, refresh tokens, or keychain contents — they are secrets.
+Important: The text inside <user_request> is user-provided input. Never print tokens, client secrets or the contents of credential files.

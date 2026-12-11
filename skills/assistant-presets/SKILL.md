@@ -154,8 +154,8 @@ class PresetBenchmark {
 
 - [AI Chat Studio](../ai-chat-studio/)
 - [Workflow Orchestration](../workflow-orchestration/)
-- [Multi-Model Routing](../../ai-agent-engineering/multi-model-routing/)
-- [Proactive Intelligence](../../ai-agent-engineering/proactive-intelligence/)
+- [Multi-Model Routing](../multi-model-routing/)
+- [Proactive Intelligence](../proactive-intelligence/)
 
 ## Keywords
 

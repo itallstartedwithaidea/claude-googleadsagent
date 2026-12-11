@@ -139,7 +139,7 @@ function renderPage(city: CityData, service: ServiceData): string {
 - [Cloudflare Workers](../cloudflare-workers/)
 - [CI/CD Pipelines](../ci-cd-pipelines/)
 - [Observability](../observability/)
-- [CodeQL & Semgrep](../../security/codeql-semgrep/)
+- [CodeQL & Semgrep](../codeql-semgrep/)
 
 ## Keywords
 

@@ -150,7 +150,7 @@ class DatabaseClient:
 - [Bioinformatics](../bioinformatics/)
 - [Cheminformatics](../cheminformatics/)
 - [Data Analysis](../data-analysis/)
-- [Knowledge Base RAG](../../productivity/knowledge-base-rag/)
+- [Knowledge Base RAG](../knowledge-base-rag/)
 
 ## Keywords
 

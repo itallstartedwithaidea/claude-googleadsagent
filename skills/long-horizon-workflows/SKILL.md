@@ -239,7 +239,7 @@ class ProgressTracker:
 - [Parallel Agent Orchestration](../parallel-agent-orchestration/) - Phases within long-horizon workflows can dispatch parallel subagents for acceleration
 - [Memory Persistence](../memory-persistence/) - Checkpoint data persistence enables workflow resume after interruptions
 - [MCP Server Creation](../mcp-server-creation/) - MCP tools provide standardized access to external APIs during workflow phases
-- [Google Ads Audit](../../google-ads/google-ads-audit/) - Full account audits across 20 categories are a canonical long-horizon workflow
+- [Google Ads Audit](../google-ads-audit/) - Full account audits across 20 categories are a canonical long-horizon workflow
 
 ## Keywords
 

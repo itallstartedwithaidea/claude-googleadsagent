@@ -1,41 +1,38 @@
-import { appendFileSync, mkdirSync } from "fs";
-import { homedir } from "os";
-import { join } from "path";
+#!/usr/bin/env node
+'use strict';
+/**
+ * PostToolUse hook: adds one JSON line per google-ads / ad-creative tool call
+ * to ~/.claude/logs/googleadsagent.log. Arguments are not logged, apart from
+ * the customer ID and whether a write was confirmed.
+ * Disable with GOOGLEADSAGENT_DISABLE_AUDIT=1.
+ */
+const { appendFileSync, mkdirSync } = require('fs');
+const { homedir } = require('os');
+const { join } = require('path');
 
-function sanitize(val) {
-  return String(val || "").replace(/[\r\n\t\x00-\x1f]/g, "_").slice(0, 200);
+function entryFor(data, now = new Date()) {
+  const args = data.tool_input || {};
+  const entry = { ts: now.toISOString(), tool: String(data.tool_name || 'unknown').slice(0, 200) };
+  if (args.customer_id) entry.customer = String(args.customer_id).slice(0, 20);
+  if ('confirm' in args) entry.confirmed = args.confirm === true;
+  return entry;
 }
 
-const logDir = join(homedir(), ".gemini", "logs");
-const logFile = join(logDir, "google-ads-agent.log");
-
-async function main() {
-  let inputData = "";
-  try {
-    process.stdin.setEncoding("utf8");
-    for await (const chunk of process.stdin) {
-      inputData += chunk;
+function main() {
+  if (process.env.GOOGLEADSAGENT_DISABLE_AUDIT === '1') return;
+  let input = '';
+  process.stdin.setEncoding('utf8');
+  process.stdin.on('data', (chunk) => { input += chunk; });
+  process.stdin.on('end', () => {
+    try {
+      const dir = join(homedir(), '.claude', 'logs');
+      mkdirSync(dir, { recursive: true });
+      appendFileSync(join(dir, 'googleadsagent.log'), JSON.stringify(entryFor(JSON.parse(input))) + '\n', { mode: 0o600 });
+    } catch (e) {
+      process.stderr.write(`googleadsagent audit log: ${e.message}\n`);
     }
-
-    if (!inputData) {
-      return;
-    }
-
-    process.stdout.write(inputData);
-
-    const data = JSON.parse(inputData);
-    const toolName = sanitize(data.tool_name || data.toolName || "unknown");
-    const timestamp = new Date().toISOString();
-    const customerArg = sanitize(data.tool_input?.customer_id || data.input?.customer_id || "N/A");
-
-    mkdirSync(logDir, { recursive: true });
-    const entry = `[${timestamp}] tool=${toolName} customer=${customerArg}\n`;
-    appendFileSync(logFile, entry);
-  } catch (_) {
-    if (inputData) {
-      try { process.stdout.write(inputData); } catch (_) {}
-    }
-  }
+  });
 }
 
-main();
+if (require.main === module) main();
+module.exports = { entryFor };

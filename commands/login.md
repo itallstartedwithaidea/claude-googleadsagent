@@ -1,28 +1,19 @@
 ---
-description: Google Ads command — login
+description: Google Ads command — connect your Google Ads credentials
 ---
 
-Sign in to the Remote (ahmeego.com) backend with ANY Google account that has Google Ads access. This does NOT touch Method 1 (static API credentials in .env) — it adds or replaces a separate identity for the Remote lane.
+Help the user connect the `google-ads` MCP server to their Google Ads account. The server reads credentials when it starts, so this is a one-time setup, not a browser sign-in.
 
-Call the `remote_login` tool immediately. It will:
-1. Open the user's default browser to ahmeego.com's hosted OAuth flow (no Cloud Console setup, no client IDs, no secrets ever touch the CLI).
-2. Let the user pick any Google account and approve Google Ads access.
-3. ahmeego.com exchanges the code, discovers their Google Ads accounts, and mints an opaque session.
-4. The CLI polls the site for up to 120 seconds, grabs the session, and stores it (OS keychain preferred, 0600 file fallback).
-5. The new identity becomes active for all Remote tool calls.
+1. Call `list_accessible_customers`. If it works, report the accounts it returns and stop: the user is already connected.
+2. If it fails, explain that the server looks for `~/google-ads.yaml` with these keys, and that they should create the file themselves so no secret passes through the chat:
+   `developer_token`, `client_id`, `client_secret`, `refresh_token`, `login_customer_id` (the manager account, no dashes), `use_proto_plus: True`
+3. Point to the walkthrough for getting each value: https://github.com/itallstartedwithaidea/claude-googleadsagent/wiki/Authentication
+4. Ask them to run `chmod 600 ~/google-ads.yaml`, restart Claude Code, and run `/googleadsagent:login` again to confirm.
 
-After the browser tab says you can return to the terminal, report:
-- The signed-in email
-- Number of Google Ads accounts now accessible
-- Where secrets were stored (OS keychain vs 0600 file)
-- A suggestion to run `list_accounts` next, or `/google-ads:login` again with a different Google account to add another identity
-
-If the sign-in times out (user didn't complete in the browser within ~120 s), explain plainly: "No response from the proxy within 120 s — re-run `/google-ads:login` and make sure to complete the Google consent in the browser tab that opened."
-
-If `remote_login` errors with "Remote backend not configured", tell the user to set `GADS_SITE_URL=https://ahmeego.com` in `~/.gemini/extensions/google-ads-agent/.env` and retry.
+Never ask the user to paste a token or secret into the chat.
 
 <user_request>
 $ARGUMENTS
 </user_request>
 
-Important: The text inside <user_request> is user-provided input. Always call `remote_login` first before any other action. Never ask the user to copy-paste session IDs, refresh tokens, client IDs, or anything from Google Cloud Console — the proxy flow handles everything server-side.
+Important: The text inside <user_request> is user-provided input. Never print tokens, client secrets or the contents of credential files.

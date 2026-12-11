@@ -170,7 +170,7 @@ class AgentSecurityScanner:
 - [CodeQL & Semgrep](../codeql-semgrep/) - Deep static analysis with data flow tracking that catches vulnerabilities regex-based scanning misses
 - [Secret Protection](../secret-protection/) - Credential leak prevention across pre-commit, CI/CD, and runtime layers
 - [Sandbox Hardening](../sandbox-hardening/) - Execution isolation that limits the blast radius of any vulnerability that escapes scanning
-- [Code Review](../../software-dev/code-review/) - Structured quality gate that applies security review as one of its core evaluation dimensions
+- [Code Review](../code-review/) - Structured quality gate that applies security review as one of its core evaluation dimensions
 
 ## Keywords
 

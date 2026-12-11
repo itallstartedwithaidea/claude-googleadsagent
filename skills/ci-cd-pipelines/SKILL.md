@@ -153,7 +153,7 @@ jobs:
 - [Cloudflare Workers](../cloudflare-workers/)
 - [Edge Rendering](../edge-rendering/)
 - [Observability](../observability/)
-- [Agent Security Scanning](../../security/agent-security-scanning/)
+- [Agent Security Scanning](../agent-security-scanning/)
 
 ## Keywords
 

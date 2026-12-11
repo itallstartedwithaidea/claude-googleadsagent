@@ -247,7 +247,7 @@ class SkillABTest {
 - [Memory Persistence](../memory-persistence/) - Session data persistence provides the raw material for cross-session pattern mining
 - [Knowledge Base Injection](../knowledge-base-injection/) - Mined patterns are deployed as injectable knowledge for future agent sessions
 - [Entity Memory Management](../entity-memory-management/) - Entity extraction feeds the pattern mining pipeline with structured observations
-- [PMax Optimization](../../google-ads/pmax-optimization/) - Auto-discovers optimization patterns from Performance Max campaign data
+- [PMax Optimization](../pmax-optimization/) - Auto-discovers optimization patterns from Performance Max campaign data
 
 ## Keywords
 

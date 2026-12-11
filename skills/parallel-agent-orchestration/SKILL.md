@@ -245,7 +245,7 @@ For orchestration, treat **file (or module) boundaries** as natural sharding key
 - [Long-Horizon Workflows](../long-horizon-workflows/) - Parallel dispatch accelerates individual phases within multi-phase workflows
 - [Multi-Model Routing](../multi-model-routing/) - Optimal model selection for parallel subagents balances cost and quality
 - [Token Optimization](../token-optimization/) - Per-subtask and total budget limits prevent runaway costs in parallel execution
-- [Google Ads Audit](../../google-ads/google-ads-audit/) - Multi-campaign audit analysis is a canonical parallel orchestration use case
+- [Google Ads Audit](../google-ads-audit/) - Multi-campaign audit analysis is a canonical parallel orchestration use case
 
 ## Keywords
 

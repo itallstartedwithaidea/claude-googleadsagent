@@ -172,8 +172,8 @@ function generateHtmlTags(config: AssetConfig): string {
 
 - [Programmatic Video](../programmatic-video/)
 - [ML Model Integration](../ml-model-integration/)
-- [Web Design Guidelines](../../web-frontend/web-design-guidelines/)
-- [Low-Code Generation](../../productivity/low-code-generation/)
+- [Web Design Guidelines](../web-design-guidelines/)
+- [Low-Code Generation](../low-code-generation/)
 
 ## Keywords
 

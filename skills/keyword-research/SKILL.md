@@ -215,7 +215,7 @@ The skill cross-references with the Competitor Analysis skill to identify keywor
 - [Ad Copy Generation](../ad-copy-generation/) - New keywords require corresponding ad copy with keyword-ad alignment
 - [Competitor Analysis](../competitor-analysis/) - Competitor keyword gaps reveal expansion opportunities
 - [Quality Score Optimization](../quality-score-optimization/) - Keyword Quality Scores guide match type and ad group restructuring decisions
-- [Knowledge Base Injection](../../ai-agent-engineering/knowledge-base-injection/) - Domain knowledge patterns power automated keyword intent classification
+- [Knowledge Base Injection](../knowledge-base-injection/) - Domain knowledge patterns power automated keyword intent classification
 
 ## Keywords
 

@@ -147,7 +147,7 @@ def explain_model(model, X_sample: np.ndarray, feature_names: list[str]):
 - [Data Analysis](../data-analysis/)
 - [Bioinformatics](../bioinformatics/)
 - [Research Methodology](../research-methodology/)
-- [Workflow Orchestration](../../productivity/workflow-orchestration/)
+- [Workflow Orchestration](../workflow-orchestration/)
 
 ## Keywords
 

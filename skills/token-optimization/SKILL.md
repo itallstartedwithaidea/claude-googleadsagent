@@ -217,7 +217,7 @@ class SemanticCache {
 - [Multi-Model Routing](../multi-model-routing/) - Model routing is the highest-leverage technique for token cost reduction
 - [Knowledge Base Injection](../knowledge-base-injection/) - Top-K pattern selection prevents context window bloat from excessive injection
 - [Memory Persistence](../memory-persistence/) - Memory injection budgets must be balanced against current-task context needs
-- [Budget Optimization](../../google-ads/budget-optimization/) - Applies analogous cost-efficiency optimization principles to ad spend allocation
+- [Budget Optimization](../budget-optimization/) - Applies analogous cost-efficiency optimization principles to ad spend allocation
 
 ## Keywords
 

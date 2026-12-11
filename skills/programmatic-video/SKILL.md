@@ -161,8 +161,8 @@ npx remotion render MainVideo --props='{"title":"Q2","metrics":[...]}'
 
 - [Web Asset Generation](../web-asset-generation/)
 - [ML Model Integration](../ml-model-integration/)
-- [View Transitions](../../web-frontend/view-transitions/)
-- [Batch Processing](../../productivity/batch-processing/)
+- [View Transitions](../view-transitions/)
+- [Batch Processing](../batch-processing/)
 
 ## Keywords
 

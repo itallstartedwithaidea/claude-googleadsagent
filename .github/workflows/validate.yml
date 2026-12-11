@@ -52,6 +52,16 @@ jobs:
           done
           exit $fail
 
+  tests:
+    name: Hook and monitor tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node --test tests/*.test.js
+
   no-secrets:
     name: No secrets scan
     runs-on: ubuntu-latest

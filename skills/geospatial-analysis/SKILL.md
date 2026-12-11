@@ -124,7 +124,7 @@ def publication_map(gdf: gpd.GeoDataFrame, column: str, title: str, output: str)
 - [Data Analysis](../data-analysis/)
 - [Machine Learning](../machine-learning/)
 - [Research Methodology](../research-methodology/)
-- [Batch Processing](../../productivity/batch-processing/)
+- [Batch Processing](../batch-processing/)
 
 ## Keywords
 

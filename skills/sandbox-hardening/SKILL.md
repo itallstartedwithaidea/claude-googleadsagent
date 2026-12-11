@@ -158,7 +158,7 @@ COMMAND_BLOCKLIST = [
 
 - [Agent Security Scanning](../agent-security-scanning/) - Vulnerability detection that identifies threats the sandbox must contain
 - [Secret Protection](../secret-protection/) - Credential isolation that prevents sandboxed agents from accessing secrets outside their scope
-- [Configuration Management](../../infrastructure/configuration-management/) - Infrastructure-as-code patterns for declaratively managing sandbox configurations across environments
+- [Configuration Management](../configuration-management/) - Infrastructure-as-code patterns for declaratively managing sandbox configurations across environments
 
 ## Keywords
 

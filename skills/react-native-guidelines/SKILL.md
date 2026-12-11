@@ -143,7 +143,7 @@ function Screen({ children }: PropsWithChildren) {
 - [React Best Practices](../react-best-practices/)
 - [Composition Patterns](../composition-patterns/)
 - [Web Design Guidelines](../web-design-guidelines/)
-- [CI/CD Pipelines](../../infrastructure/ci-cd-pipelines/)
+- [CI/CD Pipelines](../ci-cd-pipelines/)
 
 ## Keywords
 

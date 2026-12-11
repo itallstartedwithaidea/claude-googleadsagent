@@ -131,7 +131,7 @@ def sequence_analysis(fasta_path: str) -> dict:
 - [Cheminformatics](../cheminformatics/)
 - [Database Lookup](../database-lookup/)
 - [Data Analysis](../data-analysis/)
-- [Batch Processing](../../productivity/batch-processing/)
+- [Batch Processing](../batch-processing/)
 
 ## Keywords
 

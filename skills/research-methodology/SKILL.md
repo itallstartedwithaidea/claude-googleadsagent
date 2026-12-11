@@ -131,7 +131,7 @@ class ResearchProtocol:
 - [Scientific Writing](../scientific-writing/)
 - [Data Analysis](../data-analysis/)
 - [Machine Learning](../machine-learning/)
-- [Knowledge Base RAG](../../productivity/knowledge-base-rag/)
+- [Knowledge Base RAG](../knowledge-base-rag/)
 
 ## Keywords
 

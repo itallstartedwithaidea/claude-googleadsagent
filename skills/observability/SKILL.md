@@ -158,7 +158,7 @@ export default {
 - [Cloudflare Workers](../cloudflare-workers/)
 - [CI/CD Pipelines](../ci-cd-pipelines/)
 - [Service Discovery](../service-discovery/)
-- [Agent Security Scanning](../../security/agent-security-scanning/)
+- [Agent Security Scanning](../agent-security-scanning/)
 
 ## Keywords
 

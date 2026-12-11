@@ -269,7 +269,7 @@ For competitive pricing, Buddy™ monitors price benchmark data and alerts users
 - [PMax Optimization](../pmax-optimization/) - Product feed quality directly impacts Performance Max Shopping placements
 - [Competitor Analysis](../competitor-analysis/) - Competitive pricing intelligence drives Shopping bid strategy adjustments
 - [Remarketing Strategy](../remarketing-strategy/) - Dynamic remarketing uses product feed data for personalized product ads
-- [MCP Server Creation](../../ai-agent-engineering/mcp-server-creation/) - Merchant Center integration via MCP enables automated feed management tools
+- [MCP Server Creation](../mcp-server-creation/) - Merchant Center integration via MCP enables automated feed management tools
 
 ## Keywords
 

@@ -141,7 +141,7 @@ function EmailField({ error }: { error?: string }) {
 - [Composition Patterns](../composition-patterns/)
 - [React Best Practices](../react-best-practices/)
 - [View Transitions](../view-transitions/)
-- [Edge Rendering](../../infrastructure/edge-rendering/)
+- [Edge Rendering](../edge-rendering/)
 
 ## Keywords
 

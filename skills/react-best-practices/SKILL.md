@@ -127,7 +127,7 @@ const contextValue = useMemo(
 - [Composition Patterns](../composition-patterns/)
 - [View Transitions](../view-transitions/)
 - [Web Design Guidelines](../web-design-guidelines/)
-- [Edge Rendering](../../infrastructure/edge-rendering/)
+- [Edge Rendering](../edge-rendering/)
 
 ## Keywords
 

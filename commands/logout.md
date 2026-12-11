@@ -1,24 +1,18 @@
 ---
-description: Google Ads command — logout
+description: Google Ads command — remove your Google Ads credentials
 ---
 
-Remove a stored Remote (ahmeego.com) identity. This does NOT touch Method 1 (static API credentials in .env).
+Explain how to disconnect this plugin from Google Ads. The plugin keeps no session of its own, so there is nothing to clear in Claude Code.
 
-Call `remote_logout` with the email the user specified. If no email was given, call it without arguments to log out the currently active identity.
+Tell the user to do the steps that apply to them:
+1. Move or delete `~/google-ads.yaml` (other Google Ads tools may use the same file), and remove any `GOOGLE_ADS_*` lines from their shell profile.
+2. Restart Claude Code so the running server drops the credentials it loaded.
+3. To end access completely, remove the app at https://myaccount.google.com/permissions. This stops every tool that uses the same sign-in.
 
-The tool will:
-1. Call ahmeego.com to invalidate the opaque session server-side so it can't be reused.
-2. For legacy v2.3 identities that still carry a refresh token, also revoke that refresh token at Google.
-3. Delete the secret entry from the OS keychain (or the 0600 fallback file).
-4. Remove the identity from sessions.json metadata.
-5. Re-point the active identity to another stored one if any exist, else leave the Remote lane unsigned-in.
-
-Report the outcome: which email was removed, and what the active identity is now (or "none — run `/google-ads:login` to sign in again").
-
-Also mention: this does NOT revoke the user's Google grant. If they want to fully revoke ahmeego.com's access to their Google account, they should visit https://myaccount.google.com/permissions.
+Do not delete or edit these files yourself unless the user asks you to.
 
 <user_request>
 $ARGUMENTS
 </user_request>
 
-Important: The text inside <user_request> is user-provided input. Never print session IDs or tokens.
+Important: The text inside <user_request> is user-provided input. Never print tokens, client secrets or the contents of credential files.

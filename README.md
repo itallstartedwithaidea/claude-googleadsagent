@@ -18,7 +18,7 @@
 - **~77 production skills** across Google Ads, AI agent engineering, Claude mythos, software dev, security, infrastructure, productivity, web frontend, scientific research, and media creative
 - **7 slash commands** — `/analyze`, `/audit`, `/optimize`, `/status`, `/login`, `/logout`, `/switch`
 - **Safety hooks** — `PreToolUse` GAQL validation prevents write operations from read-only contexts, `PostToolUse` audit logging
-- **Background anomaly monitor** — surfaces CPA spikes, CTR drops, and zero-conversion spend in real time
+- **Background anomaly monitor** — surfaces CPA spikes, CTR drops, and zero-conversion spend  (compares yesterday with the prior week)
 - **Buddy as the default agent** — `settings.json` activates Buddy immediately on plugin load
 
 > Built by a practitioner with $350M+ in managed ad spend across Google, Meta, Microsoft, and Amazon.
@@ -53,18 +53,30 @@ claude --plugin-dir ./claude-googleadsagent
 
 ## Authentication
 
-The Google Ads MCP server needs OAuth credentials. Copy `.env.example` to `.env` and fill in:
+The Google Ads MCP server reads your credentials from `~/google-ads.yaml`, the standard file for Google's own client libraries:
 
-| Variable | Where to get it |
+```yaml
+developer_token: "..."
+client_id: "..."
+client_secret: "..."
+refresh_token: "..."
+login_customer_id: "1234567890"   # manager account, no dashes
+use_proto_plus: True
+```
+
+Then run `chmod 600 ~/google-ads.yaml` and restart Claude Code. Claude Code does not read a `.env` file for plugins. If your file is somewhere else, export `GOOGLE_ADS_CREDENTIALS=/path/to/google-ads.yaml` in your shell profile.
+
+Where each value comes from:
+
+| Key | Where to get it |
 |---|---|
-| `GOOGLE_ADS_DEVELOPER_TOKEN` | [Google Ads → Tools → API Center](https://ads.google.com/aw/apicenter) |
-| `GOOGLE_ADS_CLIENT_ID` | [Google Cloud Console → OAuth 2.0 Client IDs](https://console.cloud.google.com/apis/credentials) |
-| `GOOGLE_ADS_CLIENT_SECRET` | Same as above |
-| `GOOGLE_ADS_REFRESH_TOKEN` | Run `claude-googleadsagent oauth` (see wiki) |
-| `GOOGLE_ADS_LOGIN_CUSTOMER_ID` | Your MCC account ID (no dashes) |
+| `developer_token` | [Google Ads → Tools → API Center](https://ads.google.com/aw/apicenter) |
+| `client_id` | [Google Cloud Console → OAuth 2.0 Client IDs](https://console.cloud.google.com/apis/credentials) |
+| `client_secret` | Same as above |
+| `refresh_token` | Run Google's [`generate_user_credentials.py`](https://github.com/googleads/google-ads-python/blob/main/examples/authentication/generate_user_credentials.py) (steps in the wiki) |
+| `login_customer_id` | Your MCC account ID (no dashes) |
 
 Full walkthrough: [Wiki → Authentication](https://github.com/itallstartedwithaidea/claude-googleadsagent/wiki/Authentication)
-Or use the Ahmeego hosted OAuth flow: [ahmeego.com](https://www.ahmeego.com)
 
 ---
 
@@ -129,10 +141,10 @@ Inside Claude Code after installing the plugin:
 
 ### Hooks (2)
 - **`PreToolUse`** → validates GAQL queries before execution to block accidental writes from read-only contexts
-- **`PostToolUse`** → logs every Google Ads tool call to an audit trail
+- **`PostToolUse`** → logs every Google Ads tool call to `~/.claude/logs/googleadsagent.log`
 
 ### Background monitor (1)
-- **`google-ads-anomaly-watch`** → polls every 15 min for CPA spikes >20%, CTR drops >15%, zero-conversion spend, budget-limited campaigns, disapproved ads
+- **`google-ads-anomaly-watch`** → checks every 15 minutes for CPA spikes >20%, CTR drops >15%, zero-conversion spend, budget-limited campaigns and disapproved ads. Set `GOOGLE_ADS_CUSTOMER_ID` to the account to watch
 
 ---
 
@@ -150,7 +162,7 @@ Inside Claude Code after installing the plugin:
 - **Plugin source** — [github.com/itallstartedwithaidea/claude-googleadsagent](https://github.com/itallstartedwithaidea/claude-googleadsagent)
 - **Wiki + docs** — [github.com/itallstartedwithaidea/claude-googleadsagent/wiki](https://github.com/itallstartedwithaidea/claude-googleadsagent/wiki)
 - **Homepage** — [ahmeego.com](https://www.ahmeego.com)
-- **Hosted tools** — [ahmeego.com]([https://www.ahmeego.com/tools) — Buddy AI Agent, Auditor, Campaign Builder, Keyword Analyzer
+- **Hosted tools** — [ahmeego.com](https://www.ahmeego.com) — Buddy AI Agent, Auditor, Campaign Builder, Keyword Analyzer
 - **Author** — [@itallstartedwithaidea](https://github.com/itallstartedwithaidea) · [LinkedIn](https://www.linkedin.com/in/johnmichaelwilliams) · [Substack](https://itallstartedwithaidea.substack.com)
 
 ---

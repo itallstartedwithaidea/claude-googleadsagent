@@ -164,8 +164,8 @@ def finetune_lora(
 
 - [Programmatic Video](../programmatic-video/)
 - [Web Asset Generation](../web-asset-generation/)
-- [React Best Practices](../../web-frontend/react-best-practices/)
-- [Batch Processing](../../productivity/batch-processing/)
+- [React Best Practices](../react-best-practices/)
+- [Batch Processing](../batch-processing/)
 
 ## Keywords
 

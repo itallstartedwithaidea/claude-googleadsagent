@@ -166,8 +166,8 @@ Question: {question}"""
 
 - [AI Chat Studio](../ai-chat-studio/)
 - [Workflow Orchestration](../workflow-orchestration/)
-- [Knowledge Base Injection](../../ai-agent-engineering/knowledge-base-injection/)
-- [Entity Memory Management](../../ai-agent-engineering/entity-memory-management/)
+- [Knowledge Base Injection](../knowledge-base-injection/)
+- [Entity Memory Management](../entity-memory-management/)
 
 ## Keywords
 

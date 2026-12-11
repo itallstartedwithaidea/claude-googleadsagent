@@ -135,7 +135,7 @@ export class BuddyAgent extends DurableObject {
 - [Edge Rendering](../edge-rendering/)
 - [Observability](../observability/)
 - [Service Discovery](../service-discovery/)
-- [Sandbox Hardening](../../security/sandbox-hardening/)
+- [Sandbox Hardening](../sandbox-hardening/)
 
 ## Keywords
 

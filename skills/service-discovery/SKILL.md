@@ -140,7 +140,7 @@ function loadBalance(instances: ServiceInstance[]): ServiceInstance {
 - [Cloudflare Workers](../cloudflare-workers/)
 - [Configuration Management](../configuration-management/)
 - [Observability](../observability/)
-- [Sandbox Hardening](../../security/sandbox-hardening/)
+- [Sandbox Hardening](../sandbox-hardening/)
 
 ## Keywords
 

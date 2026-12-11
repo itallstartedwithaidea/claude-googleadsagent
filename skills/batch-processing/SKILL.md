@@ -170,8 +170,8 @@ class BatchProcessor:
 
 - [Workflow Orchestration](../workflow-orchestration/)
 - [Low-Code Generation](../low-code-generation/)
-- [Parallel Agent Orchestration](../../ai-agent-engineering/parallel-agent-orchestration/)
-- [Token Optimization](../../ai-agent-engineering/token-optimization/)
+- [Parallel Agent Orchestration](../parallel-agent-orchestration/)
+- [Token Optimization](../token-optimization/)
 
 ## Keywords
 

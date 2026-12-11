@@ -154,8 +154,8 @@ class WorkflowEngine {
 
 - [Batch Processing](../batch-processing/)
 - [AI Chat Studio](../ai-chat-studio/)
-- [Parallel Agent Orchestration](../../ai-agent-engineering/parallel-agent-orchestration/)
-- [MCP Server Creation](../../ai-agent-engineering/mcp-server-creation/)
+- [Parallel Agent Orchestration](../parallel-agent-orchestration/)
+- [MCP Server Creation](../mcp-server-creation/)
 
 ## Keywords
 

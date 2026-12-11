@@ -146,7 +146,7 @@ function handleNavigation(direction: "forward" | "back") {
 - [Composition Patterns](../composition-patterns/)
 - [React Best Practices](../react-best-practices/)
 - [Web Design Guidelines](../web-design-guidelines/)
-- [Edge Rendering](../../infrastructure/edge-rendering/)
+- [Edge Rendering](../edge-rendering/)
 
 ## Keywords
 

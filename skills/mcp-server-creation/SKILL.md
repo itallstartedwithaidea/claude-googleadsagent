@@ -207,7 +207,7 @@ await server.connect(transport);
 - [Multi-Model Routing](../multi-model-routing/) - MCP servers can integrate model routing logic into tool execution pipelines
 - [Knowledge Base Injection](../knowledge-base-injection/) - Knowledge search tools are exposed through MCP for agent-accessible domain expertise
 - [Parallel Agent Orchestration](../parallel-agent-orchestration/) - MCP tools enable standardized tool access for parallel subagent dispatch
-- [Shopping Ads](../../google-ads/shopping-ads/) - Merchant Center integration via MCP enables automated product feed management
+- [Shopping Ads](../shopping-ads/) - Merchant Center integration via MCP enables automated product feed management
 
 ## Keywords
 

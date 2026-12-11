@@ -111,7 +111,7 @@ async function runFullAudit(customerId, credentials) {
 async function extractAccountData(customer) {
   const campaigns = await customer.query(`
     SELECT campaign.id, campaign.name, campaign.status,
-           campaign.bidding_strategy_type, campaign.budget.amount_micros,
+           campaign.bidding_strategy_type, campaign_budget.amount_micros,
            metrics.impressions, metrics.clicks, metrics.cost_micros,
            metrics.conversions, metrics.conversions_value
     FROM campaign
@@ -199,7 +199,7 @@ The audit skill feeds into downstream skills: keyword findings trigger the Keywo
 - [Keyword Research](../keyword-research/) - Keyword audit findings trigger keyword expansion and negative keyword mining
 - [Ad Copy Generation](../ad-copy-generation/) - Ad copy audit findings trigger new ad variant generation
 - [Quality Score Optimization](../quality-score-optimization/) - Quality Score findings drive targeted QS improvement workflows
-- [Parallel Agent Orchestration](../../ai-agent-engineering/parallel-agent-orchestration/) - Full account audits across 20 categories benefit from parallel subagent execution
+- [Parallel Agent Orchestration](../parallel-agent-orchestration/) - Full account audits across 20 categories benefit from parallel subagent execution
 
 ## Keywords
 

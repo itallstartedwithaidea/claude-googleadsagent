@@ -128,7 +128,7 @@ class DebuggingSession:
 
 - [Test-Driven Development](../test-driven-development/) - Write the failing test that exposes the bug before applying any fix
 - [Code Review](../code-review/) - Review the fix and regression test for quality before merging
-- [Agent Security Scanning](../../security/agent-security-scanning/) - Security-focused analysis that may identify vulnerability root causes during debugging
+- [Agent Security Scanning](../agent-security-scanning/) - Security-focused analysis that may identify vulnerability root causes during debugging
 
 ## Keywords
 

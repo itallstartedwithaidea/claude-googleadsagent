@@ -123,7 +123,7 @@ def publication_figure(df: pd.DataFrame, x: str, y: str, output: str):
 - [Machine Learning](../machine-learning/)
 - [Scientific Writing](../scientific-writing/)
 - [Research Methodology](../research-methodology/)
-- [Knowledge Base RAG](../../productivity/knowledge-base-rag/)
+- [Knowledge Base RAG](../knowledge-base-rag/)
 
 ## Keywords
 

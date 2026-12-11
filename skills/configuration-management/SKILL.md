@@ -158,7 +158,7 @@ class ConfigClient<T extends Record<string, unknown>> {
 - [Service Discovery](../service-discovery/)
 - [Observability](../observability/)
 - [CI/CD Pipelines](../ci-cd-pipelines/)
-- [Secret Protection](../../security/secret-protection/)
+- [Secret Protection](../secret-protection/)
 
 ## Keywords
 

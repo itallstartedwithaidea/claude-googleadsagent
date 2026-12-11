@@ -119,7 +119,7 @@ orchestrator:
 - [Git Worktrees](../git-worktrees/) - Isolated filesystem workspaces that prevent subagents from clobbering each other's changes
 - [Writing Plans](../writing-plans/) - Plan authoring that produces the subtask specifications subagents execute against
 - [Code Review](../code-review/) - Two-stage review process that validates subagent outputs before merge
-- [Sandbox Hardening](../../security/sandbox-hardening/) - Execution isolation that constrains subagent permissions and resource usage
+- [Sandbox Hardening](../sandbox-hardening/) - Execution isolation that constrains subagent permissions and resource usage
 
 ## Keywords
 

@@ -219,7 +219,7 @@ The Buddy™ dashboard displays a real-time Quality Score health indicator for t
 - [Ad Copy Generation](../ad-copy-generation/) - eCTR and ad relevance improvements require optimized ad copy
 - [Landing Page Audit](../landing-page-audit/) - Landing page experience is one of three QS sub-components
 - [Keyword Research](../keyword-research/) - Keyword-ad group alignment directly impacts ad relevance scores
-- [Memory Persistence](../../ai-agent-engineering/memory-persistence/) - Historical QS tracking across sessions enables trend analysis and regression detection
+- [Memory Persistence](../memory-persistence/) - Historical QS tracking across sessions enables trend analysis and regression detection
 
 ## Keywords
 

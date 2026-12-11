@@ -2,7 +2,7 @@
   {
     "name": "google-ads-anomaly-watch",
     "command": "node ${CLAUDE_PLUGIN_ROOT}/monitors/anomaly-watch.js",
-    "description": "Periodically polls the Google Ads MCP server for performance anomalies (CPA spikes >20%, CTR drops >15%, zero-conversion spend) and surfaces them to Claude during the session.",
+    "description": "Checks the account in GOOGLE_ADS_CUSTOMER_ID for cost-per-conversion spikes over 20%, click-through drops over 15%, spend without conversions, budget limits and disapproved ads. Read-only.",
     "when": "always"
   }
 ]

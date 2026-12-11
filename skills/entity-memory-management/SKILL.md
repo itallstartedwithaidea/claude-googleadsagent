@@ -304,7 +304,7 @@ def assemble_entity_context(entities: list[dict], max_tokens: int = 4000) -> str
 - [Memory Persistence](../memory-persistence/) - Provides the underlying storage and retrieval layer for entity persistence
 - [Knowledge Base Injection](../knowledge-base-injection/) - Entity context is assembled and injected alongside domain knowledge patterns
 - [Continuous Learning](../continuous-learning/) - Extracted entities feed pattern mining for automated skill derivation
-- [Google Ads Audit](../../google-ads/google-ads-audit/) - Campaign, metric, and decision entities track audit findings across sessions
+- [Google Ads Audit](../google-ads-audit/) - Campaign, metric, and decision entities track audit findings across sessions
 
 ## Keywords
 

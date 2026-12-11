@@ -254,8 +254,8 @@ When designing proactive agents, mirror that flow: explicit triggers to **gather
 
 - [Knowledge Base Injection](../knowledge-base-injection/) - Proactive search fills knowledge gaps that the static knowledge base cannot cover
 - [Continuous Learning](../continuous-learning/) - Successful proactive search patterns are captured and codified into reusable triggers
-- [Competitor Analysis](../../google-ads/competitor-analysis/) - Real-time competitive intelligence is a primary proactive search trigger
-- [Conversion Tracking](../../google-ads/conversion-tracking/) - Data anomaly detection triggers proactive investigation of tracking issues
+- [Competitor Analysis](../competitor-analysis/) - Real-time competitive intelligence is a primary proactive search trigger
+- [Conversion Tracking](../conversion-tracking/) - Data anomaly detection triggers proactive investigation of tracking issues
 
 ## Keywords
 

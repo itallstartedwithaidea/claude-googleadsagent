@@ -130,7 +130,7 @@ def admet_flags(props: dict) -> list[str]:
 - [Bioinformatics](../bioinformatics/)
 - [Database Lookup](../database-lookup/)
 - [Machine Learning](../machine-learning/)
-- [Batch Processing](../../productivity/batch-processing/)
+- [Batch Processing](../batch-processing/)
 
 ## Keywords
 

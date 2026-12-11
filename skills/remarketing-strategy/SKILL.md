@@ -291,7 +291,7 @@ The skill integrates tightly with the Audience Targeting skill for list building
 - [Audience Targeting](../audience-targeting/) - Audience list building and segmentation powers remarketing list creation
 - [Ad Copy Generation](../ad-copy-generation/) - Sequential remarketing messaging requires tailored ad creative per funnel stage
 - [Conversion Tracking](../conversion-tracking/) - Accurate conversion events define post-conversion audience boundaries
-- [Entity Memory Management](../../ai-agent-engineering/entity-memory-management/) - Tracks remarketing funnel performance and audience behavior across sessions
+- [Entity Memory Management](../entity-memory-management/) - Tracks remarketing funnel performance and audience behavior across sessions
 
 ## Keywords
 

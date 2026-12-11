@@ -2,7 +2,7 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "run_gaql",
+        "matcher": "mcp__.*google-ads__execute_gaql",
         "hooks": [
           {
             "type": "command",
@@ -15,7 +15,7 @@
     ],
     "PostToolUse": [
       {
-        "matcher": ".*",
+        "matcher": "mcp__.*(google-ads|ad-creative)__.*",
         "hooks": [
           {
             "type": "command",
