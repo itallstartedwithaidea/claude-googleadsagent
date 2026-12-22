@@ -4,9 +4,10 @@ All notable changes to the Google Ads Agent plugin will be documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the plugin follows commit-SHA-based versioning (every commit on `main` is a new version in the Anthropic community marketplace).
 
-## [Unreleased] — 2026-12-10
+## [Unreleased] — 2026-12-21
 
 ### Changed
+- Skill examples use Claude Opus 5.6 and Sonnet 5.6.
 - Skill examples use Claude 5.5, GPT-6 and Gemini 4 / 3.8 in place of retired models, with current prices per token.
 - Workflow examples and our own CI use the current GitHub Actions versions.
 
